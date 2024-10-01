@@ -34,7 +34,7 @@ We are currently focused on building the core backend functionality:
 3. Developing a basic matching algorithm
 4. Setting up RESTful APIs
 
-Track our progress on the [Sprint Board] <TODO>.
+Track our progress on the [Sprint Board](https://github.com/users/parthasarathydNU/projects/8).
 
 ## Architecture
 
@@ -58,7 +58,7 @@ Join our [Discussions](https://github.com/parthasarathydNU/uber/discussions/1) t
 
 ## FAQ
 
-Find answers to common questions in our [FAQ section](link-to-faq).
+Find answers to common questions in our [FAQ section]<TODO>.
 
 ---
 
