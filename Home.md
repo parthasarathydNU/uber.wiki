@@ -54,7 +54,7 @@ We welcome contributions of all kinds! Whether you're fixing bugs, improving doc
 2. Look for open issues or create a new one
 3. Fork the repo and submit a pull request
 
-Join our [Discussions](link-to-discussions) to share ideas and get help.
+Join our [Discussions](https://github.com/parthasarathydNU/uber/discussions/1) to share ideas and get help.
 
 ## FAQ
 
